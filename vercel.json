@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "framework": null,
+  "installCommand": null,
+  "buildCommand": "node build-config.js",
+  "outputDirectory": "public"
+}
