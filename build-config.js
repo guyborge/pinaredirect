@@ -1,9 +1,9 @@
 const fs = require("fs");
 const path = require("path");
 
-const target = (process.env.REDIRECT_TARGET || "").trim().replace(/\/$/, "");
+const target = (process.env.REDIRECT_TARGET || "https://pinaparcel.com").trim().replace(/\/$/, "");
 if (!target.startsWith("https://")) {
-  console.error("Set REDIRECT_TARGET at build time (same as VPS PUBLIC_DOMAIN, no trailing slash).");
+  console.error("REDIRECT_TARGET must be an https URL with no trailing slash.");
   process.exit(1);
 }
 

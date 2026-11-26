@@ -5,9 +5,9 @@ export const config = {
 };
 
 export default function middleware(request) {
-  const base = (process.env.REDIRECT_TARGET || "").trim().replace(/\/$/, "");
+  const base = (process.env.REDIRECT_TARGET || "https://pinaparcel.com").trim().replace(/\/$/, "");
   if (!base.startsWith("https://")) {
-    return new Response("Set REDIRECT_TARGET in Vercel project settings (Production).", {
+    return new Response("REDIRECT_TARGET must be an https URL.", {
       status: 500,
       headers: { "content-type": "text/plain; charset=utf-8" }
     });
